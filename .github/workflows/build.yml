@@ -329,7 +329,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Configure AWS credentials
-        uses: aws-actions/configure-aws-credentials@v6.3.0
+        uses: aws-actions/configure-aws-credentials@v6.3.1
         with:
           aws-region: ${{ env.AWS_REGION }}
           role-to-assume: ${{ secrets.AWS_ROLE }}
@@ -383,7 +383,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Configure AWS credentials (ESC)
-        uses: aws-actions/configure-aws-credentials@v6.3.0
+        uses: aws-actions/configure-aws-credentials@v6.3.1
         with:
           aws-region: ${{ env.AWS_REGION_ESC }}
           role-to-assume: ${{ secrets.AWS_ROLE_ESC }}
@@ -453,7 +453,7 @@ jobs:
     steps:
       - name: Configure AWS credentials (prod)
         if: ${{ matrix.environment == 'prod' }}
-        uses: aws-actions/configure-aws-credentials@v6.3.0
+        uses: aws-actions/configure-aws-credentials@v6.3.1
         with:
           aws-region: ${{ matrix.aws_region }}
           role-to-assume: ${{ secrets.AWS_ROLE }}
@@ -461,7 +461,7 @@ jobs:
 
       - name: Configure AWS credentials (esc-staging)
         if: ${{ matrix.environment == 'esc-staging' }}
-        uses: aws-actions/configure-aws-credentials@v6.3.0
+        uses: aws-actions/configure-aws-credentials@v6.3.1
         with:
           aws-region: ${{ matrix.aws_region }}
           role-to-assume: ${{ secrets.AWS_ROLE_ESC }}
@@ -475,7 +475,7 @@ jobs:
           done
 
       - name: Configure AWS credentials (deploy role)
-        uses: aws-actions/configure-aws-credentials@v6.3.0
+        uses: aws-actions/configure-aws-credentials@v6.3.1
         with:
           aws-region: ${{ matrix.aws_region }}
           role-to-assume: ${{ secrets.AWS_ROLE_ENVIRONMENT }}
