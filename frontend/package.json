@@ -49,7 +49,7 @@
     "oxfmt": "0.80.0",
     "oxlint": "1.95.0",
     "oxlint-tsgolint": "7.0.2009",
-    "postcss": "8.5.33",
+    "postcss": "8.5.34",
     "postcss-preset-env": "11.6.3",
     "react-router": "8.5.3",
     "ts-node": "10.9.2",
