@@ -14,7 +14,7 @@ plugins {
     kotlin("plugin.spring") version "2.5.0"
     id("org.flywaydb.flyway") version "13.13.0"
     id("com.ncorti.ktfmt.gradle") version "0.29.0"
-    id("org.jlleitschuh.gradle.ktlint") version "14.2.0"
+    id("org.jlleitschuh.gradle.ktlint") version "15.0.0"
     id("org.owasp.dependencycheck") version "13.0.0"
 
     idea
