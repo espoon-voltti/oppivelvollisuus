@@ -62,7 +62,7 @@
     "oxfmt": "0.82.0",
     "oxlint": "1.96.0",
     "oxlint-tsgolint": "7.0.2009",
-    "tough-cookie": "6.1.0",
+    "tough-cookie": "6.1.1",
     "typescript": "7.0.2",
     "vitest": "4.1.12",
     "xml-crypto": "6.4.0",

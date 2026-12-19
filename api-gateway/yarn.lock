@@ -3073,7 +3073,7 @@ __metadata:
     redis: "npm:6.4.0"
     split2: "npm:4.2.0"
     through2: "npm:5.0.14"
-    tough-cookie: "npm:6.1.0"
+    tough-cookie: "npm:6.1.1"
     typescript: "npm:7.0.2"
     uuid: "npm:14.0.3"
     vitest: "npm:4.1.12"
@@ -4139,12 +4139,12 @@ __metadata:
   languageName: node
   linkType: hard
 
-"tough-cookie@npm:6.1.0":
-  version: 6.1.0
-  resolution: "tough-cookie@npm:6.1.0"
+"tough-cookie@npm:6.1.1":
+  version: 6.1.1
+  resolution: "tough-cookie@npm:6.1.1"
   dependencies:
     tldts: "npm:^7.0.5"
-  checksum: 10/d31b67987b16b5439a995a8ee310876f73c90fa58b036089f86e35996e8b775ec6c418f0aadf91adcccaabd62ac1bffc01b8b1ff546cb570290794edb1c7bfcf
+  checksum: 10/02c7a01b63ad14e77a8eaf1ef913fb385bb12c45385722f1e35f0ef1facd8164ce59b3fc02b16f3d16911dbb659f3a5a9c9dd437d28621a0a980bded80074afb
   languageName: node
   linkType: hard
 
