@@ -2467,12 +2467,12 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@types/node@npm:25.9.12":
-  version: 25.9.12
-  resolution: "@types/node@npm:25.9.12"
+"@types/node@npm:25.9.13":
+  version: 25.9.13
+  resolution: "@types/node@npm:25.9.13"
   dependencies:
     undici-types: "npm:>=7.24.0 <7.24.7"
-  checksum: 10/b8edc7ac8ababb069be1691336afb17b220e5eeffd818ab931257eea4d3010810829f33b67de4f08855603ca42c650875e50d0dcd13051f61957e0f8c83fa4a9
+  checksum: 10/6ae7c90064ec88b0e780e36b42cb9a1aa1821ef8887e1ed28335c9c71278a0e0680d116eb0b7463e9a4d90b0b0ab5c249688a9940f613cdf7a2bed39c3d30ab4
   languageName: node
   linkType: hard
 
@@ -3760,7 +3760,7 @@ __metadata:
     "@fortawesome/react-fontawesome": "npm:3.5.0"
     "@types/autosize": "npm:4.0.3"
     "@types/lodash": "npm:4.17.28"
-    "@types/node": "npm:25.9.12"
+    "@types/node": "npm:25.9.13"
     "@types/react": "npm:19.3.3"
     "@types/react-csv": "npm:1.1.10"
     "@types/react-dom": "npm:19.3.0"
