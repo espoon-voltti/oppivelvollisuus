@@ -133,7 +133,7 @@ dependencies {
     testImplementation("org.junit.jupiter:junit-jupiter")
     testImplementation("org.springframework.boot:spring-boot-starter-test")
     testImplementation("io.kotest:kotest-property:6.2.7")
-    testImplementation("com.microsoft.playwright:playwright:1.65.2")
+    testImplementation("com.microsoft.playwright:playwright:1.66.0")
 }
 
 tasks.withType<KotlinCompile> {
