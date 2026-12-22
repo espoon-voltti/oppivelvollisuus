@@ -225,8 +225,8 @@ tasks {
         autoUpdate = System.getenv("CI") != "true"
         analyzers.apply {
             assemblyEnabled = false
-            nodeAuditEnabled = false
-            nodeEnabled = false
+            nodeAudit.apply { enabled = false }
+            nodePackage.apply { enabled = false }
             nuspecEnabled = false
             ossIndex.apply { enabled = false }
         }
