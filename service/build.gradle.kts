@@ -8,7 +8,7 @@ import org.jetbrains.kotlin.gradle.tasks.KotlinCompile
 import org.springframework.boot.gradle.tasks.bundling.BootJar
 
 plugins {
-    id("org.springframework.boot") version "4.2.0"
+    id("org.springframework.boot") version "4.2.1"
     id("io.spring.dependency-management") version "1.1.7"
     kotlin("jvm") version "2.5.0"
     kotlin("plugin.spring") version "2.5.0"
@@ -21,16 +21,6 @@ plugins {
 }
 
 java { sourceCompatibility = JavaVersion.VERSION_25 }
-
-// CVE-2026-65637, CVE-2026-65182, CVE-2026-65183, CVE-2026-65905, CVE-2026-65927,
-// CVE-2026-68763, CVE-2026-73180, CVE-2026-68525, CVE-2026-68569, CVE-2026-66422,
-// CVE-2026-66299; overrides Spring Boot 4.1.1's tomcat 11.0.24
-extra["tomcat.version"] = "11.0.25"
-
-// Spring Boot 4.1.1 manages OpenTelemetry at 1.62.0. Set the property rather than importing the
-// BOM: an `api(platform(...))` declaration is silently overridden by Spring Boot's dependency
-// management, so it looks like a pin but isn't one.
-extra["opentelemetry.version"] = "1.65.0"
 
 repositories { mavenCentral() }
 
