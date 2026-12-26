@@ -63,7 +63,7 @@
     "oxlint": "1.98.0",
     "oxlint-tsgolint": "7.0.2009",
     "tough-cookie": "6.1.1",
-    "typescript": "7.0.2",
+    "typescript": "7.1.2",
     "vitest": "4.1.12",
     "xml-crypto": "6.4.0",
     "xml2js": "0.6.2"
