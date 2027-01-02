@@ -57,7 +57,7 @@
     "yargs": "18.2.1"
   },
   "resolutions": {
-    "shell-quote": "1.12.0"
+    "shell-quote": "1.12.1"
   },
   "engines": {
     "node": ">= 20.11.0"
